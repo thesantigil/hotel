@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Polma</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Tu CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top hotel-navbar">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#">
+            <i class="bi bi-buildings-fill"></i>
+            Bolivar Apart Hotel
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto align-items-center gap-lg-4">
+                <li class="nav-item">
+                    <a class="nav-link" href="#habitaciones">Habitaciones</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#servicios">Servicios</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#galeria">Galería</a>
+                </li>
+                <li class="nav-item">
+                    <a href="https://wa.me/2314439888"
+                       class="btn btn-reservar"
+                       target="_blank">
+                        <i class="bi bi-whatsapp"></i>
+                        Reservar
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <header class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>Tu descanso comienza aquí</h1>
+        <p>Habitaciones confortables, atención personalizada y la mejor ubicación.</p>
+
+        <div class="buttons">
+            <a href="#" class="btn">Reservar Ahora</a>
+            <a href="#" class="btn btn-outline">Ver Habitaciones</a>
+        </div>
+    </div>
+</header>
+    
+    <!-- SECCIÓN HABITACIONES -->
+    <section id="habitaciones" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-5">Nuestras Habitaciones</h2>
+                <p class="text-muted">Diseñadas para tu comodidad</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- HABITACIÓN 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <!-- IMAGEN: Cambio aquí -->
+                        <img src="assets/Img/hotel5.jpg" class="card-img-top" alt="Habitacion Suite">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Suite Premium</h4>
+                            <p class="card-text text-muted">Cama king size, balcón privado y vista al mar.</p>
+                            <a href="#" class="text-primary fw-bold">Ver detalles</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HABITACIÓN 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <!-- IMAGEN: Cambio aquí -->
+                        <img src="assets/Img/hotel2.jpg" class="card-img-top" alt="Habitacion Deluxe">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Habit Deluxe</h4>
+                            <p class="card-text text-muted">Espacio amplio, cama queen y zona de trabajo.</p>
+                            <a href="#" class="text-primary fw-bold">Ver detalles</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HABITACIÓN 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <!-- IMAGEN: Cambio aquí -->
+                        <img src="assets/Img/hotel3.jpg" class="card-img-top" alt="Habitacion Estandar">
+                        <div class="card-body text-center">
+                            <h4 class="card-title">Habitación Estándar</h4>
+                            <p class="card-text text-muted">Confort moderna, ideal para viajes de negocios.</p>
+                            <a href="#" class="text-primary fw-bold">Ver detalles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SERVICIOS -->
+    <section id="servicios" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <!-- IMAGEN: Cambio aquí -->
+                    <img src="assets/Img/confort.jpg" class="img-fluid rounded shadow" alt="Servicios">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="fw-bold display-5 mb-4">Confort</h2>
+                    <ul class="list-unstyled fs-5">
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-1"></i> Descanso y bienestar</li>
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-1"></i> Restaurante gourmet</li>
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-1"></i> WIFI alta velocidad</li>
+                        <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-1"></i> Room service 24/7</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="text-center">
+        <h1>Donde estamos</h1>
+    <div style="text-align: center;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3218.232592796247!2d-61.12620332484932!3d-36.23384344540675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bfe3395a9711fb%3A0xaa3bb132e0671c4f!2sViamonte%20731%2C%20B6550%20San%20Carlos%20de%20Bolivar%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1781618231047!5m2!1ses!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</section>
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg p-4 p-lg-5">
+                        <div class="text-center mb-4">
+                            <h2>Es momento de relajar..</h2>
+                            <p class="text-muted">Escríbenos y vive la experiencia</p>
+                        </div>
+                        
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Nombre</label>
+                                    <input type="text" class="form-control py-3" placeholder="Tu nombre" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control py-3" placeholder="Tu WhatsApp">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control py-3" placeholder="correo@ejemplo.com" required>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label">Mensaje</label>
+                                <textarea class="form-control" rows="4" placeholder="¿En qué podemos ayudarte?"></textarea>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-lg py-3 fw-bold">Enviar Mensaje</button>
+                            </div>
+                        </form>
+                        
+                        <!-- REDES SOCIALES -->
+                        <div class="text-center mt-5">
+                            <p class="fw-bold mb-3">O contáctanos directamente:</p>
+                            <!-- EDITAR: Links de redes -->
+                            <a href="https://www.facebook.com/aparthotelbolivar" target="_blank" class="btn btn-outline-dark btn-floating mx-2"><i class="bi bi-facebook fs-5"></i></a>
+                            <a href="https://www.instagram.com/bolivarapart/" target="_blank" class="btn btn-outline-dark btn-floating mx-2"><i class="bi bi-instagram fs-5"></i></a>
+                            <a href="https://wa.me/2314443048" class="btn btn-success btn-floating mx-2"><i class="bi bi-whatsapp fs-5"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-2">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
